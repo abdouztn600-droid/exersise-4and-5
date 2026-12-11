@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 7 - Search Suggestions</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    #searchName { padding: 8px; width: 250px; }
+    #suggestions {
+      list-style: none; margin: 0; padding: 0;
+      width: 266px; border: 1px solid #ccc; border-top: none;
+    }
+    #suggestions:empty { display: none; }
+    #suggestions li { padding: 8px; cursor: pointer; }
+    #suggestions li:hover { background: #eee; }
+    table { margin-top: 20px; border-collapse: collapse; }
+    td, th { border: 1px solid #999; padding: 8px 16px; }
+  </style>
+</head>
+<body>
+  <h2>Sessions</h2>
+
+  <label for="searchName">Search by Name</label><br>
+  <input type="text" id="searchName" placeholder="Search by Name" autocomplete="off">
+  <ul id="suggestions"></ul>
+
+  <table>
+    <thead>
+      <tr><th>Last Name</th><th>First Name</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Smith</td><td>John</td></tr>
+      <tr><td>Smith</td><td>Anna</td></tr>
+      <tr><td>Smithson</td><td>Paul</td></tr>
+      <tr><td>Brown</td><td>Paul</td></tr>
+      <tr><td>Taylor</td><td>Emma</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
